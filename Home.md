@@ -3,5 +3,6 @@ This wiki is to host all posts for the course
 
 # Resources
 **References**
+* Kang's Book
 
 **Links**
